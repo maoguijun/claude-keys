@@ -1,0 +1,23 @@
+{
+  "name": "claude-keys",
+  "version": "1.0.0",
+  "description": "CLI tool to manage Claude API keys and base URLs",
+  "main": "index.js",
+  "bin": {
+    "ckey": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "claude",
+    "api",
+    "cli",
+    "config"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0"
+  }
+}
